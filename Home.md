@@ -1,3 +1,6 @@
 # Welcome to the Avengers-2 wiki!
 
-Hola ,unndo
+Hola mundo
+
+### Para mayyor información
+Escríbame aquó
