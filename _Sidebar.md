@@ -3,5 +3,6 @@
 
 [Instalaciones](Instalaciones)
 
+[Contact](Contact)
 
 ### Footer
